@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -279,6 +280,7 @@
             justify-content: space-between;
             gap: 12px;
             margin-bottom: 23px;
+            flex-wrap: wrap;
         }
 
         .archive-heading h2 {
@@ -289,6 +291,30 @@
         .archive-count {
             color: var(--secondary);
             font-size: 12px;
+        }
+
+        .archive-options {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .private-toggle {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #cccccc;
+            font-size: 12px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .private-toggle input {
+            accent-color: #ff3030;
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
         }
 
         .video-grid {
@@ -654,9 +680,22 @@
 
         <div class="archive-heading">
             <h2 id="archive-title">Videos</h2>
-            <span class="archive-count" id="archive-count">
-                3 videos archived
-            </span>
+
+            <div class="archive-options">
+
+                <label class="private-toggle">
+                    <input
+                        type="checkbox"
+                        id="show-private"
+                    >
+                    Show Private Videos &amp; Shorts
+                </label>
+
+                <span class="archive-count" id="archive-count">
+                    4 videos archived
+                </span>
+
+            </div>
         </div>
 
         <div class="video-grid" id="video-grid">
@@ -724,6 +763,134 @@
 
             </article>
 
+            <!-- VIDEO: HOW TO MAKE A DEMONLIST ON GOOGLE SITES -->
+
+            <article
+                class="video-card"
+                data-title="How to Make a Demonlist on Google Sites | Easy Tutorial!"
+                data-number="Unknown"
+                data-type="Video"
+                data-uploaded="2026-10-28"
+                data-current-visibility="Public"
+                data-privated-date=""
+            >
+
+                <a
+                    class="thumbnail-link"
+                    href="https://youtu.be/5jrPbuWwJoM?is=thdoRg_r3kGi7F4C"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch How to Make a Demonlist on Google Sites"
+                >
+                    <img
+                        src="https://img.youtube.com/vi/5jrPbuWwJoM/hqdefault.jpg"
+                        alt="How to Make a Demonlist on Google Sites thumbnail"
+                        loading="lazy"
+                    >
+                </a>
+
+                <div class="video-info">
+
+                    <h3 class="video-title">
+                        How to Make a Demonlist on Google Sites | Easy Tutorial!
+                    </h3>
+
+                    <div class="video-meta">
+
+                        <div class="meta-row">
+                            <span class="meta-label">Number</span>
+                            <span class="meta-value">Unknown</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Type</span>
+                            <span class="meta-value">Video</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Visibility</span>
+                            <span class="visibility public">PUBLIC</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Uploaded</span>
+                            <span
+                                class="meta-value time-ago"
+                                data-date="2026-10-28"
+                            >
+                                Loading...
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- SHORT: FSTRP 2.0 MORPH UPDATE LEAKS -->
+
+            <article
+                class="video-card"
+                data-title="FSTRP 2.0 LEAKS — MORPH UPDATE 🧬🔥 (DECEMBER 4!)"
+                data-number="Unknown"
+                data-type="Short"
+                data-uploaded="2026-12-02"
+                data-current-visibility="Public"
+                data-privated-date=""
+            >
+
+                <a
+                    class="thumbnail-link"
+                    href="https://youtube.com/shorts/_TAJPpshq_Y?is=GaEZiV2PAo4Uw35S"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Watch FSTRP 2.0 Morph Update Leaks"
+                >
+                    <img
+                        src="https://img.youtube.com/vi/_TAJPpshq_Y/hqdefault.jpg"
+                        alt="FSTRP 2.0 Morph Update Leaks thumbnail"
+                        loading="lazy"
+                    >
+                </a>
+
+                <div class="video-info">
+
+                    <h3 class="video-title">
+                        FSTRP 2.0 LEAKS — MORPH UPDATE 🧬🔥 (DECEMBER 4!)
+                    </h3>
+
+                    <div class="video-meta">
+
+                        <div class="meta-row">
+                            <span class="meta-label">Number</span>
+                            <span class="meta-value">Unknown</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Type</span>
+                            <span class="meta-value">Short</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Visibility</span>
+                            <span class="visibility public">PUBLIC</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Uploaded</span>
+                            <span
+                                class="meta-value time-ago"
+                                data-date="2026-12-02"
+                            >
+                                Loading...
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </article>
+
             <!-- SHORT: FIGHTING ANIMATION PART 15 -->
 
             <article
@@ -774,9 +941,7 @@
                         </div>
 
                         <div class="meta-row">
-                            <span
-                                class="meta-label"
-                            >Uploaded</span>
+                            <span class="meta-label">Uploaded</span>
                             <span
                                 class="meta-value time-ago"
                                 data-date="2026-09-26"
@@ -790,7 +955,65 @@
 
             </article>
 
-            <!-- VIDEO #1: SKIBIDI TOILET 1 BUT PAPER -->
+            <!-- PRIVATE SHORT #2: SKIBIDI TOILET 2 BUT PAPER -->
+
+            <article
+                class="video-card"
+                data-title="Skibidi Toilet 2 But Paper"
+                data-number="2"
+                data-type="Short"
+                data-uploaded="2023-12-19"
+                data-current-visibility="Private"
+                data-privated-date=""
+            >
+
+                <!-- No thumbnail added yet. This private video is not clickable. -->
+
+                <div class="thumbnail-link private-thumbnail">
+                    <div class="thumbnail-placeholder">
+                        Thumbnail not available
+                    </div>
+                </div>
+
+                <div class="video-info">
+
+                    <h3 class="video-title">
+                        Skibidi Toilet 2 But Paper
+                    </h3>
+
+                    <div class="video-meta">
+
+                        <div class="meta-row">
+                            <span class="meta-label">Number</span>
+                            <span class="meta-value">2</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Type</span>
+                            <span class="meta-value">Short</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Visibility</span>
+                            <span class="visibility private">PRIVATE</span>
+                        </div>
+
+                        <div class="meta-row">
+                            <span class="meta-label">Uploaded</span>
+                            <span
+                                class="meta-value time-ago"
+                                data-date="2023-12-19"
+                            >
+                                Loading...
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </article>
+
+            <!-- SHORT #1: SKIBIDI TOILET 1 BUT PAPER -->
 
             <article
                 class="video-card"
@@ -868,6 +1091,7 @@
         const archiveCount = document.getElementById("archive-count");
         const videoGrid = document.getElementById("video-grid");
         const timeTravelPanel = document.getElementById("time-travel");
+        const showPrivateCheckbox = document.getElementById("show-private");
 
         const videoCards = Array.from(
             document.querySelectorAll(".video-card")
@@ -878,6 +1102,9 @@
         );
 
         const EARLIEST_DATE = "2023-12-19";
+
+        let currentDate = getTodayString();
+        let isTimeTravelActive = false;
 
         function getTodayString() {
             const now = new Date();
@@ -979,6 +1206,7 @@
         function renderArchive(selectedDate, isTimeTravel) {
             const activeTab = document.querySelector(".tab.active");
             const activeFilter = activeTab ? activeTab.dataset.filter : "all";
+            const showPrivate = showPrivateCheckbox.checked;
 
             const sortedCards = [...videoCards].sort((a, b) =>
                 b.dataset.uploaded.localeCompare(a.dataset.uploaded)
@@ -996,7 +1224,12 @@
                     activeFilter === "time-travel" ||
                     type === activeFilter;
 
-                const shouldShow = Boolean(visibility) && matchesTab;
+                const isPrivate = visibility === "Private";
+
+                const shouldShow =
+                    Boolean(visibility) &&
+                    matchesTab &&
+                    (!isPrivate || showPrivate);
 
                 card.style.display = shouldShow ? "" : "none";
 
@@ -1035,9 +1268,7 @@
                     ". Videos uploaded after this date are hidden, and visibility reflects the recorded status at that time.";
             } else {
                 archiveTitle.textContent =
-                    activeFilter === "Short" ? "Shorts" :
-                    activeFilter === "time-travel" ? "Videos" :
-                    activeFilter === "all" ? "Videos" : "Videos";
+                    activeFilter === "Short" ? "Shorts" : "Videos";
 
                 travelStatus.innerHTML =
                     "<strong>Present Day:</strong> Showing the current archive, newest to oldest.";
@@ -1076,7 +1307,10 @@
                 return;
             }
 
-            renderArchive(selectedDate, selectedDate !== today);
+            currentDate = selectedDate;
+            isTimeTravelActive = selectedDate !== today;
+
+            renderArchive(selectedDate, isTimeTravelActive);
 
             document.getElementById("videos").scrollIntoView({
                 behavior: "smooth",
@@ -1086,6 +1320,9 @@
 
         function returnToPresent() {
             const today = getTodayString();
+
+            currentDate = today;
+            isTimeTravelActive = false;
 
             dateInput.value = today;
             renderArchive(today, false);
@@ -1111,10 +1348,8 @@
 
                 if (tab.dataset.filter === "Short") {
                     archiveTitle.textContent = "Shorts";
-                    renderArchive(getTodayString(), false);
                 } else {
                     archiveTitle.textContent = "Videos";
-                    renderArchive(getTodayString(), false);
                 }
 
                 document.getElementById("videos").scrollIntoView({
@@ -1127,11 +1362,16 @@
         travelButton.addEventListener("click", travelToDate);
         presentButton.addEventListener("click", returnToPresent);
 
+        showPrivateCheckbox.addEventListener("change", () => {
+            renderArchive(currentDate, isTimeTravelActive);
+        });
+
         dateInput.min = EARLIEST_DATE;
         dateInput.max = getTodayString();
         dateInput.value = getTodayString();
 
         // Start with the current archive in newest-to-oldest order.
+        // Private videos and Shorts are hidden by default.
         returnToPresent();
     </script>
 
