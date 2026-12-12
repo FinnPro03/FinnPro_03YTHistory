@@ -1585,6 +1585,9 @@
 
         const EARLIEST_DATE = "2023-12-19";
 
+        const GLOBAL_PRIVATE_DATE = "2024-06-25";
+        const GLOBAL_PUBLIC_AGAIN_DATE = "2026-12-07";
+
         let currentDate = getTodayString();
         let isTimeTravelActive = false;
 
@@ -1658,15 +1661,38 @@
             return daysAgo + (daysAgo === 1 ? " Day Ago" : " Days Ago");
         }
 
+        /* GLOBAL VISIBILITY HISTORY */
+
         function getVisibilityAtDate(card, selectedDate) {
             const uploaded = card.dataset.uploaded;
-            const currentVisibility = card.dataset.currentVisibility;
-            const privatedDate = card.dataset.privatedDate;
-            const publicDate = card.dataset.publicDate;
 
+            // Videos cannot appear before their upload date.
             if (selectedDate < uploaded) {
                 return null;
             }
+
+            // Every video uploaded BEFORE June 25, 2024
+            // automatically follows this global visibility history.
+            if (uploaded < GLOBAL_PRIVATE_DATE) {
+                if (
+                    selectedDate >= GLOBAL_PRIVATE_DATE &&
+                    selectedDate < GLOBAL_PUBLIC_AGAIN_DATE
+                ) {
+                    return "Private";
+                }
+
+                if (selectedDate >= GLOBAL_PUBLIC_AGAIN_DATE) {
+                    return "Public";
+                }
+
+                return card.dataset.currentVisibility || "Public";
+            }
+
+            // Videos uploaded on or after June 25, 2024
+            // use their individual visibility history.
+            const currentVisibility = card.dataset.currentVisibility;
+            const privatedDate = card.dataset.privatedDate;
+            const publicDate = card.dataset.publicDate;
 
             let visibility = currentVisibility;
 
